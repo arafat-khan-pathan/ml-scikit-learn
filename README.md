@@ -1,6 +1,6 @@
 # ML with Scikit-learn
 
-Beginner-friendly Python notebooks for learning basic machine learning with Scikit-learn
+Beginner-friendly Python notebooks for learning basic machine learning with Scikit-learn.
 
 ## Topics
 
